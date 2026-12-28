@@ -184,11 +184,11 @@ dependencies {
     testImplementation("org.junit.vintage:junit-vintage-engine:6.1.3")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
     testImplementation("junit:junit:${junitVersion}")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 
     // Property-Based Testing (jqwik)
-    testImplementation("net.jqwik:jqwik:1.10.1")
-    testImplementation("net.jqwik:jqwik-engine:1.10.1")
+    testImplementation("net.jqwik:jqwik:1.10.2")
+    testImplementation("net.jqwik:jqwik-engine:1.10.2")
 
     // Fuzz Testing (Jazzer via JUnit integration)
     testImplementation("com.code-intelligence:jazzer-api:0.30.0")
